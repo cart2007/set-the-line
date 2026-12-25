@@ -72,3 +72,30 @@ $$;
 revoke all on public.players, public.scores, public.blocked_words from anon, authenticated;
 revoke execute on function public.submit_score(uuid, text, date, int), public.leaderboard(text, date, uuid) from public, authenticated;
 grant execute on function public.submit_score(uuid, text, date, int), public.leaderboard(text, date, uuid) to anon;
+
+-- Daily player counts. One anonymous row per browser per day, closed to the public.
+create table if not exists public.visits (
+  day date not null,
+  visitor uuid not null,
+  started_at timestamptz,
+  finished_at timestamptz,
+  first_seen timestamptz not null default now(),
+  primary key (day, visitor)
+);
+create index if not exists visits_visitor on public.visits (visitor);
+alter table public.visits enable row level security;
+revoke all on public.visits from anon, authenticated;
+
+create or replace function public.count_visit(p_visitor uuid, p_step text)
+returns void language sql security definer set search_path = '' as $$
+  insert into public.visits as v (day, visitor, started_at, finished_at)
+  select (now() at time zone 'America/Chicago')::date, p_visitor,
+         case when p_step in ('start','finish') then now() end,
+         case when p_step = 'finish' then now() end
+  where p_visitor is not null and p_step in ('visit','start','finish')
+  on conflict (day, visitor) do update set
+    started_at = coalesce(v.started_at, excluded.started_at),
+    finished_at = coalesce(v.finished_at, excluded.finished_at);
+$$;
+revoke execute on function public.count_visit(uuid, text) from public, authenticated;
+grant execute on function public.count_visit(uuid, text) to anon;

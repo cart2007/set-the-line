@@ -1,5 +1,5 @@
 import { LEAGUES, scoreGame, outcome } from './scoring.js';
-import { boardOn, me, submit, fetchBoard, rowsHTML } from './board.js';
+import { boardOn, me, submit, count, fetchBoard, rowsHTML } from './board.js';
 
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -127,6 +127,8 @@ function round(i) {
   });
   app.querySelector('#lock').onclick = () => {
     state.guesses[i] = { ...v }; save('stl:' + set.date, state); reveal(i);
+    if (i === 0) count('start');
+    if (i === set.games.length - 1) count('finish');
   };
   draw();
 }
@@ -210,3 +212,4 @@ if (boardOn) document.querySelectorAll('[data-board]').forEach(e => { e.hidden =
 addEventListener('hashchange', show);
 await loadGames();
 show();
+count('visit');

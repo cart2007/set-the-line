@@ -11,5 +11,8 @@ if (BOARD.url) {
   // An invalid name, so nothing is saved.
   const reply = await call('submit_score', { p_player: id, p_name: '!', p_day: day, p_score: 0 });
   if (!Array.isArray(board.rows) || reply.ok !== false) throw new Error('Unexpected answer from the leaderboard');
+  // An unknown step, so nothing is counted.
+  const c = await fetch(`${BOARD.url}/rest/v1/rpc/count_visit`, { method: 'POST', headers: { apikey: BOARD.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_visitor: id, p_step: 'check' }) });
+  if (!c.ok) throw new Error(`count_visit: ${c.status} ${await c.text()}`);
   console.log(`Leaderboard is up, ${board.rows.length} players listed.`);
 }
