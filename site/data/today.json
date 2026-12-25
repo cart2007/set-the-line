@@ -1,130 +1,130 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "games": [
   {
-   "id": "401910170",
+   "id": "401874412",
+   "league": "cfb",
+   "day": "2026-12-23",
+   "neutral": true,
+   "note": "AWM New Orleans Bowl",
+   "away": {
+    "place": "Louisiana",
+    "nick": "Ragin' Cajuns",
+    "abbr": "UL",
+    "color": "ce181e",
+    "alt": "000000",
+    "score": 31
+   },
+   "home": {
+    "place": "Jacksonville State",
+    "nick": "Gamecocks",
+    "abbr": "JXST",
+    "color": "cc0000",
+    "alt": "000000",
+    "score": 25
+   },
+   "line": 6.5,
+   "total": 48.5
+  },
+  {
+   "id": "401910185",
    "league": "nba",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Detroit",
-    "nick": "Pistons",
-    "abbr": "DET",
-    "color": "1d428a",
-    "alt": "c8102e",
-    "score": 127
-   },
-   "home": {
-    "place": "Oklahoma City",
-    "nick": "Thunder",
-    "abbr": "OKC",
-    "color": "007ac1",
-    "alt": "ef3b24",
+    "place": "Dallas",
+    "nick": "Mavericks",
+    "abbr": "DAL",
+    "color": "0064b1",
+    "alt": "bbc4ca",
     "score": 117
    },
-   "line": 1.5,
-   "total": 218.5
-  },
-  {
-   "id": "401873129",
-   "league": "nfl",
-   "day": "2026-12-20",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "Cincinnati",
-    "nick": "Bengals",
-    "abbr": "CIN",
-    "color": "fb4f14",
-    "alt": "000000",
-    "score": 20
-   },
    "home": {
-    "place": "Carolina",
-    "nick": "Panthers",
-    "abbr": "CAR",
-    "color": "0085ca",
-    "alt": "000000",
-    "score": 45
+    "place": "Sacramento",
+    "nick": "Kings",
+    "abbr": "SAC",
+    "color": "5a2d81",
+    "alt": "6a7a82",
+    "score": 111
    },
-   "line": 3.5,
-   "total": 56.5
+   "line": 7.5,
+   "total": 228.5
   },
   {
-   "id": "401892985",
-   "league": "nhl",
+   "id": "401927067",
+   "league": "wcbb",
    "day": "2026-12-22",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "New Jersey",
-    "nick": "Devils",
-    "abbr": "NJ",
-    "color": "e30b2b",
-    "alt": "000000",
-    "score": 2
+    "place": "Old Dominion",
+    "nick": "Monarchs",
+    "abbr": "ODU",
+    "color": "003768",
+    "alt": "a1d2f1",
+    "score": 43
    },
    "home": {
-    "place": "New York",
-    "nick": "Rangers",
-    "abbr": "NYR",
-    "color": "0056ae",
-    "alt": "e51937",
-    "score": 3
+    "place": "Illinois",
+    "nick": "Fighting Illini",
+    "abbr": "ILL",
+    "color": "ff5f05",
+    "alt": "13294b",
+    "score": 110
    },
-   "line": 62,
-   "total": 6.5
+   "line": -33.5,
+   "total": 143.5
   },
   {
-   "id": "401909794",
+   "id": "401921807",
    "league": "mcbb",
    "day": "2026-12-22",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Indiana State",
-    "nick": "Sycamores",
-    "abbr": "INST",
-    "color": "00669a",
-    "alt": "f0f0f0",
-    "score": 61
+    "place": "Sacred Heart",
+    "nick": "Pioneers",
+    "abbr": "SHU",
+    "color": "a40012",
+    "alt": "c29472",
+    "score": 66
    },
    "home": {
-    "place": "Kansas",
-    "nick": "Jayhawks",
-    "abbr": "KU",
-    "color": "0051ba",
-    "alt": "e8000d",
+    "place": "Kentucky",
+    "nick": "Wildcats",
+    "abbr": "UK",
+    "color": "0033a0",
+    "alt": "ffffff",
     "score": 91
    },
-   "line": -32.5,
-   "total": 153.5
+   "line": -30.5,
+   "total": 165.5
   },
   {
-   "id": "401874297",
-   "league": "cfb",
-   "day": "2026-12-19",
+   "id": "401873140",
+   "league": "nfl",
+   "day": "2026-12-24",
    "neutral": false,
-   "note": "College Football Playoff First Round Game",
+   "note": "",
    "away": {
-    "place": "Boise State",
-    "nick": "Broncos",
-    "abbr": "BSU",
-    "color": "0033a0",
-    "alt": "d64309",
-    "score": 18
+    "place": "Houston",
+    "nick": "Texans",
+    "abbr": "HOU",
+    "color": "021018",
+    "alt": "eb0028",
+    "score": 17
    },
    "home": {
-    "place": "Texas",
-    "nick": "Longhorns",
-    "abbr": "TEX",
-    "color": "af5c37",
-    "alt": "ffffff",
-    "score": 44
+    "place": "Philadelphia",
+    "nick": "Eagles",
+    "abbr": "PHI",
+    "color": "06424d",
+    "alt": "000000",
+    "score": 13
    },
-   "line": -17.5,
-   "total": 51.5
+   "line": 6.5,
+   "total": 35.5
   }
  ]
 }
