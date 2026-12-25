@@ -70,5 +70,5 @@ returns json language sql stable security definer set search_path = '' as $$
 $$;
 
 revoke all on public.players, public.scores, public.blocked_words from anon, authenticated;
-revoke execute on function public.submit_score(uuid, text, date, int), public.leaderboard(text, date, uuid) from public;
+revoke execute on function public.submit_score(uuid, text, date, int), public.leaderboard(text, date, uuid) from public, authenticated;
 grant execute on function public.submit_score(uuid, text, date, int), public.leaderboard(text, date, uuid) to anon;
