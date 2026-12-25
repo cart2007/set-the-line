@@ -1,4 +1,5 @@
 import { LEAGUES, scoreGame, outcome } from './scoring.js';
+import { boardOn, me, submit, fetchBoard, rowsHTML } from './board.js';
 
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -28,19 +29,56 @@ const missText = m => m === 0 ? 'Dead on' : `${+m.toFixed(1)} off`;
 
 let set, state, stats;
 
-async function start() {
+async function loadGames() {
   try {
     const r = await fetch('data/today.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error(r.status);
     set = await r.json();
-  } catch {
-    app.innerHTML = `<p class="msg">Today's games didn't load. Check your connection, then reload the page.</p>`;
-    return;
-  }
-  document.getElementById('date').textContent = day(set.date, { weekday: 'long', month: 'long', day: 'numeric' });
+  } catch { return; }
   state = load('stl:' + set.date, { guesses: [] });
   stats = load('stl:stats', { days: {} });
-  state.guesses.length >= set.games.length ? finish() : round(state.guesses.length);
+}
+
+// ---- screens ----
+const $ = id => document.getElementById(id);
+const views = [...document.querySelectorAll('[data-view]')];
+let opened = false;
+function show() {
+  let name = location.hash.slice(1);
+  if (!views.some(v => v.dataset.view === name) || (name === 'leaderboard' && !boardOn)) name = 'home';
+  for (const v of views) v.hidden = v.dataset.view !== name;
+  for (const a of document.querySelectorAll('nav a')) a.getAttribute('href') === '#' + name ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  scrollTo(0, 0);
+  if (name === 'home') home();
+  if (name === 'play' && !opened) {
+    if (!set) { app.innerHTML = `<p class="msg">Today's games didn't load. Check your connection, then reload the page.</p>`; return; }
+    opened = true;
+    state.guesses.length >= set.games.length ? finish() : round(state.guesses.length);
+  }
+  if (name === 'leaderboard') board(tab);
+}
+function home() {
+  if (!set) return;
+  const n = state.guesses.length, all = set.games.length;
+  $('playBtn').textContent = n === 0 ? "Play today's games" : n < all ? `Continue with game ${n + 1}` : 'See your score';
+  $('playNote').textContent = `${day(set.date, { weekday: 'long', month: 'long', day: 'numeric' })}. ${n >= all ? 'New games tomorrow morning.' : 'Free. No sign-up.'}`;
+  if (boardOn) fetchBoard('today', set.date).then(b => {
+    $('topFive').innerHTML = b.rows.length ? rowsHTML(b.rows.slice(0, 5)) : '<p style="text-align:center">No scores yet today. Yours could be first.</p>';
+  }).catch(() => { $('topFive').innerHTML = ''; });
+}
+let tab = 'today';
+async function board(t) {
+  tab = t;
+  document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-pressed', b.dataset.tab === t));
+  const box = $('board');
+  if (!box.innerHTML) box.innerHTML = '<p class="msg">Loading scores…</p>';
+  let html;
+  try {
+    const b = await fetchBoard(t, set.date);
+    html = b.rows.length ? rowsHTML(b.rows) + (b.mine && !b.rows.some(r => r.me) ? rowsHTML([b.mine]) : '')
+      : '<p class="msg">No scores yet. Finish today\'s games to go first.</p>';
+  } catch { html = '<p class="msg">The leaderboard didn\'t load. Try again in a minute.</p>'; }
+  if (tab === t) box.innerHTML = html;
 }
 
 const pips = now => `<ol class="rounds" aria-label="Round ${now + 1} of ${set.games.length}">${set.games.map((g, i) => {
@@ -122,16 +160,53 @@ function finish() {
   for (let d = new Date(set.date + 'T12:00:00Z'); stats.days[d.toISOString().slice(0, 10)] != null; d.setUTCDate(d.getUTCDate() - 1)) streak++;
   const word = sum >= 900 ? 'The books should hire you.' : sum >= 750 ? 'Sharp. Very few misses.' : sum >= 550 ? 'Solid read on the board.' : sum >= 350 ? 'A few got away from you.' : 'Rough slate. New games tomorrow.';
   app.innerHTML = `<div class="total"><b>${sum}</b><p>out of 1,000. ${word}</p></div>
+  ${boardOn ? '<div class="join" id="join"></div>' : ''}
   <ol class="card">${rows.map(({ g, s }) => { const c = colors(g); return `<li style="--a:#${c.a};--h:#${c.h}"><span>${esc(g.away.place)} at ${esc(g.home.place)}</span><b>${s}</b></li>`; }).join('')}</ol>
   <div class="stats"><div><b>${streak}</b>day streak</div><div><b>${Math.round(all.reduce((a, b) => a + b, 0) / all.length)}</b>average</div><div><b>${Math.max(...all)}</b>best day</div></div>
   <div class="go"><button id="share">Copy result</button></div><p class="msg" style="padding:0 20px 32px">Five new games every morning.</p>`;
+  if (boardOn) join(sum);
   const share = app.querySelector('#share');
   share.onclick = async () => {
     const bar = rows.map(r => r.s >= 160 ? '🟩' : r.s >= 100 ? '🟨' : r.s >= 50 ? '🟧' : '🟥').join('');
-    const url = /github\.io$/.test(location.hostname) ? '\n' + location.origin + location.pathname : '';
+    const url = /github\.io$/.test(location.hostname) ? '\n' + 'https://' + location.host + location.pathname : '';
     const text = `Set the Line, ${day(set.date, { month: 'short', day: 'numeric' })}\n${bar} ${sum}/1000${url}`;
     try { await navigator.clipboard.writeText(text); share.textContent = 'Copied'; }
     catch { share.parentElement.insertAdjacentHTML('afterend', `<p class="msg" style="padding:0 20px 24px;white-space:pre-line">${esc(text)}</p>`); }
   };
 }
-start();
+
+// ---- adding a score to the leaderboard ----
+async function join(sum, editing) {
+  const box = $('join');
+  if (me.name && !editing) {
+    box.innerHTML = '<p>Adding your score…</p>';
+    const r = await submit(me.name, set.date, sum).catch(() => null);
+    if (r?.ok) {
+      box.innerHTML = `<p>You're <b>#${+r.rank}</b> of ${+r.players} today as <b>${esc(me.name)}</b>.</p><a class="btn plain" href="#leaderboard">See the leaderboard</a><button class="link">Change name</button>`;
+      box.querySelector('button').onclick = () => join(sum, true);
+    } else {
+      box.innerHTML = `<p>${r?.error ? esc(r.error) : "Your score didn't reach the leaderboard."}</p><button class="plain">${r?.error ? 'Pick another name' : 'Try again'}</button>`;
+      box.querySelector('button').onclick = () => join(sum, !!r?.error);
+    }
+    return;
+  }
+  box.innerHTML = `<label for="name">Put your score on the leaderboard</label>
+    <form><input id="name" maxlength="16" autocomplete="nickname" placeholder="Pick a nickname" value="${esc(me.name)}"><button>Add</button></form><small id="nameNote" role="status">Everyone can see this, so don't use your full name.</small>`;
+  box.querySelector('form').onsubmit = async e => {
+    e.preventDefault();
+    const name = $('name').value.trim().replace(/\s+/g, ' '), note = $('nameNote'), b = box.querySelector('button');
+    if (!/^[A-Za-z0-9 _.-]{3,16}$/.test(name)) { note.textContent = 'Use 3 to 16 letters, numbers, spaces, dots or dashes.'; return; }
+    b.disabled = true;
+    const r = await submit(name, set.date, sum).catch(() => null);
+    b.disabled = false;
+    if (r?.ok) { me.save(name); join(sum); } else note.textContent = r?.error ?? "That didn't go through. Try again in a minute.";
+  };
+}
+
+const demo = $('demo');
+demo.oninput = () => demo.parentElement.style.setProperty('--p', demo.value / 100);
+document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => board(b.dataset.tab));
+if (boardOn) document.querySelectorAll('[data-board]').forEach(e => { e.hidden = false; });
+addEventListener('hashchange', show);
+await loadGames();
+show();

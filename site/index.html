@@ -3,9 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Set the Line</title>
-<meta name="claude:search" content="Set the Line is a daily sports guessing game. Each day has five recently finished pro and college games, and the player guesses the betting spread and over/under for each. Two team colors fill the screen and the player drags the border between them. Closer guesses earn more points, up to 1,000 a day.">
-<meta name="description" content="Five real games a day. Guess the spread and the over/under. Closer is better.">
+<title>Set the Line: daily sports spread guessing game</title>
+<meta name="claude:search" content="Set the Line is a free daily sports guessing game. The home screen has a Play button; each day has five recently finished pro and college games, and the player guesses the betting spread and over/under for each by dragging the border between two team colors. Closer guesses earn more points, up to 1,000 a day.">
+<meta name="description" content="A free daily sports game. Five real NFL, NBA, college, NHL and MLB games a day: guess the spread and the over/under. The closer you are, the more you score.">
+<link rel="canonical" href="https://cart2007.github.io/set-the-line/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Set the Line">
+<meta property="og:title" content="Set the Line: can you guess the spread?">
+<meta property="og:description" content="Five real games a day. Guess the spread and the over/under. Free, no sign-up.">
+<meta property="og:url" content="https://cart2007.github.io/set-the-line/">
+<meta property="og:image" content="https://cart2007.github.io/set-the-line/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","Game"],"name":"Set the Line","url":"https://cart2007.github.io/set-the-line/","applicationCategory":"GameApplication","operatingSystem":"Any","description":"A free daily sports game. Guess the spread and over/under for five real games.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&family=Sofia+Sans+Extra+Condensed:wght@600..900&display=swap">
@@ -13,19 +24,64 @@
 </head>
 <body>
 <header>
-  <h1>Set the Line</h1>
-  <p id="date"></p>
+  <a class="brand" href="#home">Set the Line</a>
+  <nav aria-label="Main"><a href="#play">Play</a><a href="#leaderboard" data-board hidden>Leaderboard</a><a href="#how-to-play">How to play</a></nav>
 </header>
-<main id="app" aria-live="off"><p class="msg">Loading today's games…</p></main>
-<footer>
-  <details>
-    <summary>How it works</summary>
-    <p>You get five finished games a day. For each one, guess the spread and the over/under that sportsbooks had when it started. You see the teams and nothing else.</p>
-    <p>Each guess is worth up to 100 points, so a perfect day is 1,000. You lose points in proportion to how far off you are, and the allowance depends on the sport: a 3-point miss costs more in football than a 3-point miss on a basketball total.</p>
-    <p>Hockey and baseball spreads are almost always 1.5, so there you guess the favorite's moneyline instead. A moneyline of −150 means betting $150 to win $100, so a bigger number means a heavier favorite.</p>
-    <p>This is a guessing game. No money is involved.</p>
-  </details>
-</footer>
+<main>
+  <section data-view="home">
+    <div class="field hero" style="--p:.5">
+      <div class="side" style="--c:#ff6b1a;--t:#000"><h1>Set the Line</h1></div>
+      <div class="side home" aria-hidden="true" style="--c:#12308f;--t:#fff"><p>Set the Line</p></div>
+      <div class="edge"></div>
+      <input id="demo" type="range" min="0" max="100" value="50" aria-label="Try dragging the line">
+    </div>
+    <div class="start">
+      <p>Five real games a day. Guess the spread and the over/under. The closer you are, the more you score.</p>
+      <a class="btn" id="playBtn" href="#play">Play today's games</a>
+      <small id="playNote">Free. No sign-up.</small>
+    </div>
+    <div class="steps">
+      <div><h2>See the matchup</h2><p>Two teams, a date and a place. No records, rankings or scores to help you.</p></div>
+      <div><h2>Set your numbers</h2><p>Drag the line toward the underdog to set the spread, then pick the over/under.</p></div>
+      <div><h2>See how close you got</h2><p>Each guess is worth up to 100 points. A perfect day is 1,000.</p></div>
+    </div>
+    <div class="top" data-board hidden><h2>Today's leaders</h2><div id="topFive"></div><a class="btn plain" href="#leaderboard">See the leaderboard</a></div>
+  </section>
+
+  <section data-view="play" hidden><div id="app"><p class="msg">Loading today's games…</p></div></section>
+
+  <section data-view="leaderboard" class="page" hidden>
+    <h2 class="h">Leaderboard</h2>
+    <div class="tabs" role="group" aria-label="Time period"><button data-tab="today" aria-pressed="true">Today</button><button data-tab="week" aria-pressed="false">Last 7 days</button><button data-tab="all" aria-pressed="false">All time</button></div>
+    <div id="board" aria-live="polite"></div>
+  </section>
+
+  <section data-view="how-to-play" class="page text" hidden>
+    <h2 class="h">How to play</h2>
+    <p>You get five finished games a day from the NFL, NBA, WNBA, NHL, MLB, college football and college basketball. For each one, guess the numbers sportsbooks had when the game started.</p>
+    <h3>What is the spread?</h3>
+    <p>The number of points the favorite is expected to win by. If Kansas is −7.5, sportsbooks expect Kansas to win by about 7 or 8. “Pick 'em” means neither team is favored.</p>
+    <h3>What is the over/under?</h3>
+    <p>The number of points both teams are expected to score combined.</p>
+    <h3>Why is it a moneyline in hockey and baseball?</h3>
+    <p>Spreads in those sports are almost always 1.5, so you guess the favorite's moneyline instead. −150 means betting $150 to win $100. A bigger number means a heavier favorite.</p>
+    <h3>How does scoring work?</h3>
+    <p>Each guess is worth up to 100 points, and you lose points in proportion to how far off you are. The allowance depends on the sport: a 3-point miss costs more on a football total than on a basketball total.</p>
+    <h3>When do new games come out?</h3>
+    <p>Every morning, before most of the United States is awake. Everyone gets the same five.</p>
+    <p><a class="btn" href="#play">Play today's games</a></p>
+  </section>
+
+  <section data-view="about" class="page text" hidden>
+    <h2 class="h">About and privacy</h2>
+    <p>Set the Line is a free guessing game made for fun. It takes no bets, pays no prizes and involves no money. It isn't connected to any league, team, school, sportsbook or news company. Team names are used only to identify the games.</p>
+    <h3>What is saved</h3>
+    <p>Your guesses, streak and scores are saved in your own browser. Clearing your browser data erases them.</p>
+    <p data-board hidden>If you add your score to the leaderboard, the name you choose, your daily scores and a random player number are stored in the leaderboard's database. Everyone can see the name and scores. You never need to give an email or your real name, so please don't use your full name.</p>
+    <p>Fonts load from Google, and the site is hosted by GitHub, so both receive your internet address, as with most websites.</p>
+  </section>
+</main>
+<footer><p>For fun only. No betting, no prizes.</p><a href="#about">About and privacy</a></footer>
 <script type="module" src="game.js"></script>
 </body>
 </html>
