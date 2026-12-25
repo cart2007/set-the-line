@@ -3,40 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Set the Line: daily sports spread guessing game</title>
-<meta name="claude:search" content="Set the Line is a free daily sports guessing game. The home screen has a Play button; each day has five recently finished pro and college games, and the player guesses the betting spread and over/under for each by dragging the border between two team colors. Closer guesses earn more points, up to 1,000 a day.">
+<title>Chalkhound: the daily guess-the-spread game</title>
+<meta name="claude:search" content="Chalkhound is a free daily sports guessing game. The home screen has a Play button; each day has five recently finished pro and college games, and the player guesses the betting spread and over/under for each by dragging the border between two team colors. Closer guesses earn more points, up to 1,000 a day.">
 <meta name="description" content="A free daily sports game. Five real NFL, NBA, college, NHL and MLB games a day: guess the spread and the over/under. The closer you are, the more you score.">
-<link rel="canonical" href="https://cart2007.github.io/set-the-line/">
+<link rel="canonical" href="https://chalkhound.com/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Set the Line">
-<meta property="og:title" content="Set the Line: can you guess the spread?">
+<meta property="og:site_name" content="Chalkhound">
+<meta property="og:title" content="Chalkhound: can you guess the spread?">
 <meta property="og:description" content="Five real games a day. Guess the spread and the over/under. Free, no sign-up.">
-<meta property="og:url" content="https://cart2007.github.io/set-the-line/">
-<meta property="og:image" content="https://cart2007.github.io/set-the-line/share.png">
+<meta property="og:url" content="https://chalkhound.com/">
+<meta property="og:image" content="https://chalkhound.com/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","Game"],"name":"Set the Line","url":"https://cart2007.github.io/set-the-line/","applicationCategory":"GameApplication","operatingSystem":"Any","description":"A free daily sports game. Guess the spread and over/under for five real games.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["WebApplication","Game"],"name":"Chalkhound","url":"https://chalkhound.com/","applicationCategory":"GameApplication","operatingSystem":"Any","description":"A free daily sports game. Guess the spread and over/under for five real games.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&family=Sofia+Sans+Extra+Condensed:wght@600..900&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="hound" viewBox="0 0 120 120"><g fill="currentColor"><path d="M40 21C26 15 11 28 9 52c-2 22 5 42 16 43 9 0 11-18 10-43 0-12 2-22 5-31Z"/><path d="M80 21c14-6 29 7 31 31 2 22-5 42-16 43-9 0-11-18-10-43 0-12-2-22-5-31Z"/><path d="M45 20c9-5 21-5 30 0 4 10 5 21 5 32 0 13-4 20-5 33-1 14-8 22-15 22s-14-8-15-22c-1-13-5-20-5-33 0-11 1-22 5-32Z"/></g><g fill="var(--c)"><ellipse cx="50" cy="52" rx="4" ry="5.5"/><ellipse cx="70" cy="52" rx="4" ry="5.5"/><path d="M50 80c0-5 5-7 10-7s10 2 10 7c0 4-5 9-8 10v8h-4v-8c-3-1-8-6-8-10Z"/></g></symbol></svg>
 <header>
-  <a class="brand" href="#home">Set the Line</a>
+  <a class="brand" href="#home"><svg class="hound" aria-hidden="true"><use href="#hound"/></svg>Chalkhound</a>
   <nav aria-label="Main"><a href="#play">Play</a><a href="#leaderboard" data-board hidden>Leaderboard</a><a href="#how-to-play">How to play</a></nav>
 </header>
 <main>
   <section data-view="home">
     <div class="field hero" style="--p:.5">
-      <div class="side" style="--c:#ff6b1a;--t:#000"><h1>Set the Line</h1></div>
-      <div class="side home" aria-hidden="true" style="--c:#12308f;--t:#fff"><p>Set the Line</p></div>
+      <div class="side" style="--c:#ff6b1a;--t:#000"><div><svg class="hound" aria-hidden="true"><use href="#hound"/></svg><h1>Chalkhound</h1></div></div>
+      <div class="side home" aria-hidden="true" style="--c:#12308f;--t:#fff"><div><svg class="hound" aria-hidden="true"><use href="#hound"/></svg><p>Chalkhound</p></div></div>
       <div class="edge"></div>
       <input id="demo" type="range" min="0" max="100" value="50" aria-label="Try dragging the line">
     </div>
     <div class="start">
-      <p>Five real games a day. Guess the spread and the over/under. The closer you are, the more you score.</p>
+      <p><strong>Guess the spread. Every day.</strong></p>
+      <p>Five real games. Guess the spread and the over/under. The closer you are, the more you score.</p>
       <a class="btn" id="playBtn" href="#play">Play today's games</a>
       <small id="playNote">Free. No sign-up.</small>
     </div>
@@ -59,6 +61,8 @@
   <section data-view="how-to-play" class="page text" hidden>
     <h2 class="h">How to play</h2>
     <p>You get five finished games a day from the NFL, NBA, WNBA, NHL, MLB, college football and college basketball. For each one, guess the numbers sportsbooks had when the game started.</p>
+    <h3>What does Chalkhound mean?</h3>
+    <p>“Chalk” is betting slang for the favorite. A chalkhound can sniff out who was favored, and by how much.</p>
     <h3>What is the spread?</h3>
     <p>The number of points the favorite is expected to win by. If Kansas is −7.5, sportsbooks expect Kansas to win by about 7 or 8. “Pick 'em” means neither team is favored.</p>
     <h3>What is the over/under?</h3>
@@ -74,7 +78,7 @@
 
   <section data-view="about" class="page text" hidden>
     <h2 class="h">About and privacy</h2>
-    <p>Set the Line is a free guessing game made for fun. It takes no bets, pays no prizes and involves no money. It isn't connected to any league, team, school, sportsbook or news company. Team names are used only to identify the games.</p>
+    <p>Chalkhound is a free guessing game made for fun. It takes no bets, pays no prizes and involves no money. It isn't connected to any league, team, school, sportsbook or news company. Team names are used only to identify the games.</p>
     <h3>What is saved</h3>
     <p>Your guesses, streak and scores are saved in your own browser. Clearing your browser data erases them.</p>
     <p data-board hidden>If you add your score to the leaderboard, the name you choose, your daily scores and a random player number are stored in the leaderboard's database. Everyone can see the name and scores. You never need to give an email or your real name, so please don't use your full name.</p>

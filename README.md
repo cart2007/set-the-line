@@ -1,4 +1,4 @@
-# Set the Line
+# Chalkhound
 
 A daily sports guessing game. Five recently finished pro and college games, no records or hints. Guess the spread and the over/under for each. The closer you are, the more points you get, up to 1,000 a day.
 

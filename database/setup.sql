@@ -1,4 +1,4 @@
--- Leaderboard for Set the Line (Supabase / Postgres).
+-- Leaderboard for Chalkhound (Supabase / Postgres).
 -- The tables are closed to the public. Visitors can only call the two functions below.
 create table if not exists public.players (
   id uuid primary key,

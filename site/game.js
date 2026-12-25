@@ -168,8 +168,8 @@ function finish() {
   const share = app.querySelector('#share');
   share.onclick = async () => {
     const bar = rows.map(r => r.s >= 160 ? '🟩' : r.s >= 100 ? '🟨' : r.s >= 50 ? '🟧' : '🟥').join('');
-    const url = /github\.io$/.test(location.hostname) ? '\n' + 'https://' + location.host + location.pathname : '';
-    const text = `Set the Line, ${day(set.date, { month: 'short', day: 'numeric' })}\n${bar} ${sum}/1000${url}`;
+    const url = '\nchalkhound.com';
+    const text = `Chalkhound, ${day(set.date, { month: 'short', day: 'numeric' })}\n${bar} ${sum}/1000${url}`;
     try { await navigator.clipboard.writeText(text); share.textContent = 'Copied'; }
     catch { share.parentElement.insertAdjacentHTML('afterend', `<p class="msg" style="padding:0 20px 24px;white-space:pre-line">${esc(text)}</p>`); }
   };
