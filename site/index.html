@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set the Line</title>
+<meta name="claude:search" content="Set the Line is a daily sports guessing game. Each day has five recently finished pro and college games, and the player guesses the betting spread and over/under for each. Two team colors fill the screen and the player drags the border between them. Closer guesses earn more points, up to 1,000 a day.">
+<meta name="description" content="Five real games a day. Guess the spread and the over/under. Closer is better.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..800&family=Sofia+Sans+Extra+Condensed:wght@600..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Set the Line</h1>
+  <p id="date"></p>
+</header>
+<main id="app" aria-live="off"><p class="msg">Loading today's games…</p></main>
+<footer>
+  <details>
+    <summary>How it works</summary>
+    <p>You get five finished games a day. For each one, guess the spread and the over/under that sportsbooks had when it started. You see the teams and nothing else.</p>
+    <p>Each guess is worth up to 100 points, so a perfect day is 1,000. You lose points in proportion to how far off you are, and the allowance depends on the sport: a 3-point miss costs more in football than a 3-point miss on a basketball total.</p>
+    <p>Hockey and baseball spreads are almost always 1.5, so there you guess the favorite's moneyline instead. A moneyline of −150 means betting $150 to win $100, so a bigger number means a heavier favorite.</p>
+    <p>This is a guessing game. No money is involved.</p>
+  </details>
+</footer>
+<script type="module" src="game.js"></script>
+</body>
+</html>
