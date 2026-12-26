@@ -1,130 +1,130 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "games": [
   {
-   "id": "401874412",
+   "id": "401874416",
    "league": "cfb",
-   "day": "2026-12-23",
+   "day": "2026-12-24",
    "neutral": true,
-   "note": "AWM New Orleans Bowl",
+   "note": "Sheraton Hawaiʻi Bowl",
    "away": {
-    "place": "Louisiana",
-    "nick": "Ragin' Cajuns",
-    "abbr": "UL",
-    "color": "ce181e",
-    "alt": "000000",
-    "score": 31
-   },
-   "home": {
-    "place": "Jacksonville State",
-    "nick": "Gamecocks",
-    "abbr": "JXST",
-    "color": "cc0000",
+    "place": "San Diego State",
+    "nick": "Aztecs",
+    "abbr": "SDSU",
+    "color": "a6192e",
     "alt": "000000",
     "score": 25
    },
-   "line": 6.5,
-   "total": 48.5
+   "home": {
+    "place": "UNLV",
+    "nick": "Rebels",
+    "abbr": "UNLV",
+    "color": "cf0a2c",
+    "alt": "cac8c8",
+    "score": 47
+   },
+   "line": -7,
+   "total": 50.5
   },
   {
-   "id": "401910185",
+   "id": "401873143",
+   "league": "nfl",
+   "day": "2026-12-25",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Los Angeles",
+    "nick": "Rams",
+    "abbr": "LAR",
+    "color": "003594",
+    "alt": "ffd100",
+    "score": 13
+   },
+   "home": {
+    "place": "Seattle",
+    "nick": "Seahawks",
+    "abbr": "SEA",
+    "color": "002a5c",
+    "alt": "69be28",
+    "score": 20
+   },
+   "line": -3.5,
+   "total": 37.5
+  },
+  {
+   "id": "401920578",
+   "league": "mcbb",
+   "day": "2026-12-23",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Georgetown",
+    "nick": "Hoyas",
+    "abbr": "GTWN",
+    "color": "110E42",
+    "alt": "001c58",
+    "score": 63
+   },
+   "home": {
+    "place": "UConn",
+    "nick": "Huskies",
+    "abbr": "CONN",
+    "color": "0c2340",
+    "alt": "a2aaad",
+    "score": 87
+   },
+   "line": -13.5,
+   "total": 144.5
+  },
+  {
+   "id": "401910172",
    "league": "nba",
    "day": "2026-12-23",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Dallas",
-    "nick": "Mavericks",
-    "abbr": "DAL",
-    "color": "0064b1",
-    "alt": "bbc4ca",
-    "score": 117
+    "place": "Detroit",
+    "nick": "Pistons",
+    "abbr": "DET",
+    "color": "1d428a",
+    "alt": "c8102e",
+    "score": 102
    },
    "home": {
-    "place": "Sacramento",
-    "nick": "Kings",
-    "abbr": "SAC",
-    "color": "5a2d81",
-    "alt": "6a7a82",
-    "score": 111
+    "place": "Atlanta",
+    "nick": "Hawks",
+    "abbr": "ATL",
+    "color": "c8102e",
+    "alt": "fdb927",
+    "score": 129
    },
-   "line": 7.5,
-   "total": 228.5
+   "line": -2.5,
+   "total": 219.5
   },
   {
-   "id": "401927067",
+   "id": "401923024",
    "league": "wcbb",
-   "day": "2026-12-22",
+   "day": "2026-12-23",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Old Dominion",
-    "nick": "Monarchs",
-    "abbr": "ODU",
-    "color": "003768",
-    "alt": "a1d2f1",
-    "score": 43
+    "place": "UConn",
+    "nick": "Huskies",
+    "abbr": "CONN",
+    "color": "0c2340",
+    "alt": "a2aaad",
+    "score": 99
    },
    "home": {
-    "place": "Illinois",
-    "nick": "Fighting Illini",
-    "abbr": "ILL",
-    "color": "ff5f05",
-    "alt": "13294b",
-    "score": 110
-   },
-   "line": -33.5,
-   "total": 143.5
-  },
-  {
-   "id": "401921807",
-   "league": "mcbb",
-   "day": "2026-12-22",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "Sacred Heart",
-    "nick": "Pioneers",
-    "abbr": "SHU",
-    "color": "a40012",
-    "alt": "c29472",
-    "score": 66
-   },
-   "home": {
-    "place": "Kentucky",
+    "place": "Villanova",
     "nick": "Wildcats",
-    "abbr": "UK",
-    "color": "0033a0",
-    "alt": "ffffff",
-    "score": 91
+    "abbr": "VILL",
+    "color": "00205b",
+    "alt": "13b5ea",
+    "score": 79
    },
-   "line": -30.5,
-   "total": 165.5
-  },
-  {
-   "id": "401873140",
-   "league": "nfl",
-   "day": "2026-12-24",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "Houston",
-    "nick": "Texans",
-    "abbr": "HOU",
-    "color": "021018",
-    "alt": "eb0028",
-    "score": 17
-   },
-   "home": {
-    "place": "Philadelphia",
-    "nick": "Eagles",
-    "abbr": "PHI",
-    "color": "06424d",
-    "alt": "000000",
-    "score": 13
-   },
-   "line": 6.5,
-   "total": 35.5
+   "line": 23.5,
+   "total": 138.5
   }
  ]
 }

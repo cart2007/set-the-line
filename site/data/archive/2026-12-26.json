@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-26",
+ "games": [
+  {
+   "id": "401874416",
+   "league": "cfb",
+   "day": "2026-12-24",
+   "neutral": true,
+   "note": "Sheraton Hawaiʻi Bowl",
+   "away": {
+    "place": "San Diego State",
+    "nick": "Aztecs",
+    "abbr": "SDSU",
+    "color": "a6192e",
+    "alt": "000000",
+    "score": 25
+   },
+   "home": {
+    "place": "UNLV",
+    "nick": "Rebels",
+    "abbr": "UNLV",
+    "color": "cf0a2c",
+    "alt": "cac8c8",
+    "score": 47
+   },
+   "line": -7,
+   "total": 50.5
+  },
+  {
+   "id": "401873143",
+   "league": "nfl",
+   "day": "2026-12-25",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Los Angeles",
+    "nick": "Rams",
+    "abbr": "LAR",
+    "color": "003594",
+    "alt": "ffd100",
+    "score": 13
+   },
+   "home": {
+    "place": "Seattle",
+    "nick": "Seahawks",
+    "abbr": "SEA",
+    "color": "002a5c",
+    "alt": "69be28",
+    "score": 20
+   },
+   "line": -3.5,
+   "total": 37.5
+  },
+  {
+   "id": "401920578",
+   "league": "mcbb",
+   "day": "2026-12-23",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Georgetown",
+    "nick": "Hoyas",
+    "abbr": "GTWN",
+    "color": "110E42",
+    "alt": "001c58",
+    "score": 63
+   },
+   "home": {
+    "place": "UConn",
+    "nick": "Huskies",
+    "abbr": "CONN",
+    "color": "0c2340",
+    "alt": "a2aaad",
+    "score": 87
+   },
+   "line": -13.5,
+   "total": 144.5
+  },
+  {
+   "id": "401910172",
+   "league": "nba",
+   "day": "2026-12-23",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Detroit",
+    "nick": "Pistons",
+    "abbr": "DET",
+    "color": "1d428a",
+    "alt": "c8102e",
+    "score": 102
+   },
+   "home": {
+    "place": "Atlanta",
+    "nick": "Hawks",
+    "abbr": "ATL",
+    "color": "c8102e",
+    "alt": "fdb927",
+    "score": 129
+   },
+   "line": -2.5,
+   "total": 219.5
+  },
+  {
+   "id": "401923024",
+   "league": "wcbb",
+   "day": "2026-12-23",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "UConn",
+    "nick": "Huskies",
+    "abbr": "CONN",
+    "color": "0c2340",
+    "alt": "a2aaad",
+    "score": 99
+   },
+   "home": {
+    "place": "Villanova",
+    "nick": "Wildcats",
+    "abbr": "VILL",
+    "color": "00205b",
+    "alt": "13b5ea",
+    "score": 79
+   },
+   "line": 23.5,
+   "total": 138.5
+  }
+ ]
+}
