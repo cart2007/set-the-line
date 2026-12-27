@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-27",
+ "games": [
+  {
+   "id": "401873141",
+   "league": "nfl",
+   "day": "2026-12-25",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Green Bay",
+    "nick": "Packers",
+    "abbr": "GB",
+    "color": "204e32",
+    "alt": "ffb612",
+    "score": 19
+   },
+   "home": {
+    "place": "Chicago",
+    "nick": "Bears",
+    "abbr": "CHI",
+    "color": "0b1c3a",
+    "alt": "e64100",
+    "score": 21
+   },
+   "line": -3.5,
+   "total": 47.5
+  },
+  {
+   "id": "401874422",
+   "league": "cfb",
+   "day": "2026-12-26",
+   "neutral": true,
+   "note": "Cactus Bowl",
+   "away": {
+    "place": "Minnesota",
+    "nick": "Golden Gophers",
+    "abbr": "MINN",
+    "color": "5e0a2f",
+    "alt": "fab41c",
+    "score": 3
+   },
+   "home": {
+    "place": "UCF",
+    "nick": "Knights",
+    "abbr": "UCF",
+    "color": "000000",
+    "alt": "b4a169",
+    "score": 24
+   },
+   "line": -3.5,
+   "total": 41.5
+  },
+  {
+   "id": "401910194",
+   "league": "nba",
+   "day": "2026-12-26",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Memphis",
+    "nick": "Grizzlies",
+    "abbr": "MEM",
+    "color": "5d76a9",
+    "alt": "12173f",
+    "score": 122
+   },
+   "home": {
+    "place": "LA",
+    "nick": "Clippers",
+    "abbr": "LAC",
+    "color": "12173f",
+    "alt": "c8102e",
+    "score": 100
+   },
+   "line": 9.5,
+   "total": 222.5
+  },
+  {
+   "id": "401893004",
+   "league": "nhl",
+   "day": "2026-12-26",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Vegas",
+    "nick": "Golden Knights",
+    "abbr": "VGK",
+    "color": "344043",
+    "alt": "b4975a",
+    "score": 3
+   },
+   "home": {
+    "place": "San Jose",
+    "nick": "Sharks",
+    "abbr": "SJ",
+    "color": "00788a",
+    "alt": "070707",
+    "score": 4
+   },
+   "line": 66,
+   "total": 6.5
+  },
+  {
+   "id": "401873145",
+   "league": "nfl",
+   "day": "2026-12-26",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Cincinnati",
+    "nick": "Bengals",
+    "abbr": "CIN",
+    "color": "fb4f14",
+    "alt": "000000",
+    "score": 41
+   },
+   "home": {
+    "place": "Indianapolis",
+    "nick": "Colts",
+    "abbr": "IND",
+    "color": "003b75",
+    "alt": "ffffff",
+    "score": 23
+   },
+   "line": 8.5,
+   "total": 53.5
+  }
+ ]
+}
