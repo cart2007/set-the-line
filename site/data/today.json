@@ -1,130 +1,130 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "games": [
   {
-   "id": "401873141",
-   "league": "nfl",
-   "day": "2026-12-25",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "Green Bay",
-    "nick": "Packers",
-    "abbr": "GB",
-    "color": "204e32",
-    "alt": "ffb612",
-    "score": 19
-   },
-   "home": {
-    "place": "Chicago",
-    "nick": "Bears",
-    "abbr": "CHI",
-    "color": "0b1c3a",
-    "alt": "e64100",
-    "score": 21
-   },
-   "line": -3.5,
-   "total": 47.5
-  },
-  {
-   "id": "401874422",
-   "league": "cfb",
-   "day": "2026-12-26",
-   "neutral": true,
-   "note": "Cactus Bowl",
-   "away": {
-    "place": "Minnesota",
-    "nick": "Golden Gophers",
-    "abbr": "MINN",
-    "color": "5e0a2f",
-    "alt": "fab41c",
-    "score": 3
-   },
-   "home": {
-    "place": "UCF",
-    "nick": "Knights",
-    "abbr": "UCF",
-    "color": "000000",
-    "alt": "b4a169",
-    "score": 24
-   },
-   "line": -3.5,
-   "total": 41.5
-  },
-  {
-   "id": "401910194",
+   "id": "401910193",
    "league": "nba",
    "day": "2026-12-26",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Memphis",
-    "nick": "Grizzlies",
-    "abbr": "MEM",
-    "color": "5d76a9",
-    "alt": "12173f",
-    "score": 122
+    "place": "Phoenix",
+    "nick": "Suns",
+    "abbr": "PHX",
+    "color": "29127a",
+    "alt": "e56020",
+    "score": 109
    },
    "home": {
-    "place": "LA",
-    "nick": "Clippers",
-    "abbr": "LAC",
-    "color": "12173f",
-    "alt": "c8102e",
-    "score": 100
+    "place": "Dallas",
+    "nick": "Mavericks",
+    "abbr": "DAL",
+    "color": "0064b1",
+    "alt": "bbc4ca",
+    "score": 117
    },
-   "line": 9.5,
-   "total": 222.5
+   "line": -2.5,
+   "total": 220.5
   },
   {
-   "id": "401893004",
+   "id": "401892994",
    "league": "nhl",
    "day": "2026-12-26",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Vegas",
-    "nick": "Golden Knights",
-    "abbr": "VGK",
-    "color": "344043",
-    "alt": "b4975a",
-    "score": 3
+    "place": "Tampa Bay",
+    "nick": "Lightning",
+    "abbr": "TB",
+    "color": "003e7e",
+    "alt": "ffffff",
+    "score": 1
    },
    "home": {
-    "place": "San Jose",
-    "nick": "Sharks",
-    "abbr": "SJ",
-    "color": "00788a",
-    "alt": "070707",
+    "place": "Florida",
+    "nick": "Panthers",
+    "abbr": "FLA",
+    "color": "e51937",
+    "alt": "002d62",
     "score": 4
    },
-   "line": 66,
+   "line": 20,
    "total": 6.5
   },
   {
-   "id": "401873145",
-   "league": "nfl",
+   "id": "401874419",
+   "league": "cfb",
    "day": "2026-12-26",
+   "neutral": true,
+   "note": "Duke's Mayo Bowl",
+   "away": {
+    "place": "Illinois",
+    "nick": "Fighting Illini",
+    "abbr": "ILL",
+    "color": "ff5f05",
+    "alt": "13294b",
+    "score": 35
+   },
+   "home": {
+    "place": "North Carolina",
+    "nick": "Tar Heels",
+    "abbr": "UNC",
+    "color": "7bafd4",
+    "alt": "13294b",
+    "score": 14
+   },
+   "line": -9.5,
+   "total": 45.5
+  },
+  {
+   "id": "401873151",
+   "league": "nfl",
+   "day": "2026-12-27",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Cincinnati",
-    "nick": "Bengals",
-    "abbr": "CIN",
-    "color": "fb4f14",
-    "alt": "000000",
-    "score": 41
+    "place": "New England",
+    "nick": "Patriots",
+    "abbr": "NE",
+    "color": "002a5c",
+    "alt": "c60c30",
+    "score": 0
    },
    "home": {
-    "place": "Indianapolis",
-    "nick": "Colts",
-    "abbr": "IND",
-    "color": "003b75",
+    "place": "New York",
+    "nick": "Jets",
+    "abbr": "NYJ",
+    "color": "115740",
     "alt": "ffffff",
-    "score": 23
+    "score": 34
    },
-   "line": 8.5,
-   "total": 53.5
+   "line": -2.5,
+   "total": 41.5
+  },
+  {
+   "id": "401909101",
+   "league": "nba",
+   "day": "2026-12-25",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Denver",
+    "nick": "Nuggets",
+    "abbr": "DEN",
+    "color": "0e2240",
+    "alt": "fec524",
+    "score": 116
+   },
+   "home": {
+    "place": "Golden State",
+    "nick": "Warriors",
+    "abbr": "GS",
+    "color": "fdb927",
+    "alt": "1d428a",
+    "score": 108
+   },
+   "line": 3.5,
+   "total": 236.5
   }
  ]
 }
