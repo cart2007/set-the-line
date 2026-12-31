@@ -1,0 +1,130 @@
+{
+ "date": "2026-12-31",
+ "games": [
+  {
+   "id": "401926066",
+   "league": "mcbb",
+   "day": "2026-12-30",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "New Haven",
+    "nick": "Chargers",
+    "abbr": "NHVN",
+    "color": "041e42",
+    "alt": "ffc425",
+    "score": 53
+   },
+   "home": {
+    "place": "Nebraska",
+    "nick": "Cornhuskers",
+    "abbr": "NEB",
+    "color": "e31937",
+    "alt": "ffffff",
+    "score": 93
+   },
+   "line": -37.5,
+   "total": 140.5
+  },
+  {
+   "id": "401873155",
+   "league": "nfl",
+   "day": "2026-12-28",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "New York",
+    "nick": "Giants",
+    "abbr": "NYG",
+    "color": "003c7f",
+    "alt": "c9243f",
+    "score": 10
+   },
+   "home": {
+    "place": "Detroit",
+    "nick": "Lions",
+    "abbr": "DET",
+    "color": "0076b6",
+    "alt": "bbbbbb",
+    "score": 17
+   },
+   "line": -7.5,
+   "total": 50.5
+  },
+  {
+   "id": "401893032",
+   "league": "nhl",
+   "day": "2026-12-30",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Edmonton",
+    "nick": "Oilers",
+    "abbr": "EDM",
+    "color": "00205b",
+    "alt": "ff4c00",
+    "score": 4
+   },
+   "home": {
+    "place": "Boston",
+    "nick": "Bruins",
+    "abbr": "BOS",
+    "color": "231f20",
+    "alt": "fdb71a",
+    "score": 1
+   },
+   "line": 42,
+   "total": 6.5
+  },
+  {
+   "id": "401910219",
+   "league": "nba",
+   "day": "2026-12-29",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Houston",
+    "nick": "Rockets",
+    "abbr": "HOU",
+    "color": "ce0e2d",
+    "alt": "000000",
+    "score": 113
+   },
+   "home": {
+    "place": "Los Angeles",
+    "nick": "Lakers",
+    "abbr": "LAL",
+    "color": "552583",
+    "alt": "fdb927",
+    "score": 131
+   },
+   "line": 1.5,
+   "total": 225.5
+  },
+  {
+   "id": "401922064",
+   "league": "wcbb",
+   "day": "2026-12-30",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Minnesota",
+    "nick": "Golden Gophers",
+    "abbr": "MINN",
+    "color": "5e0a2f",
+    "alt": "fab41c",
+    "score": 81
+   },
+   "home": {
+    "place": "Maryland",
+    "nick": "Terrapins",
+    "abbr": "MD",
+    "color": "ce1126",
+    "alt": "ffffff",
+    "score": 84
+   },
+   "line": -5.5,
+   "total": 146.5
+  }
+ ]
+}

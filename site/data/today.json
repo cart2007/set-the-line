@@ -1,130 +1,130 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "games": [
   {
-   "id": "401921857",
-   "league": "wcbb",
-   "day": "2026-12-29",
+   "id": "401926066",
+   "league": "mcbb",
+   "day": "2026-12-30",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Michigan State",
-    "nick": "Spartans",
-    "abbr": "MSU",
-    "color": "173f35",
-    "alt": "ffffff",
-    "score": 78
+    "place": "New Haven",
+    "nick": "Chargers",
+    "abbr": "NHVN",
+    "color": "041e42",
+    "alt": "ffc425",
+    "score": 53
    },
    "home": {
-    "place": "Michigan",
-    "nick": "Wolverines",
-    "abbr": "MICH",
-    "color": "00274c",
-    "alt": "ffcb05",
-    "score": 89
+    "place": "Nebraska",
+    "nick": "Cornhuskers",
+    "abbr": "NEB",
+    "color": "e31937",
+    "alt": "ffffff",
+    "score": 93
    },
-   "line": -21.5,
-   "total": 149.5
+   "line": -37.5,
+   "total": 140.5
   },
   {
-   "id": "401893014",
-   "league": "nhl",
+   "id": "401873155",
+   "league": "nfl",
    "day": "2026-12-28",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Nashville",
-    "nick": "Predators",
-    "abbr": "NSH",
-    "color": "fdba31",
-    "alt": "002d62",
-    "score": 2
+    "place": "New York",
+    "nick": "Giants",
+    "abbr": "NYG",
+    "color": "003c7f",
+    "alt": "c9243f",
+    "score": 10
    },
    "home": {
-    "place": "Florida",
-    "nick": "Panthers",
-    "abbr": "FLA",
-    "color": "e51937",
-    "alt": "002d62",
-    "score": 3
+    "place": "Detroit",
+    "nick": "Lions",
+    "abbr": "DET",
+    "color": "0076b6",
+    "alt": "bbbbbb",
+    "score": 17
    },
-   "line": -66,
+   "line": -7.5,
+   "total": 50.5
+  },
+  {
+   "id": "401893032",
+   "league": "nhl",
+   "day": "2026-12-30",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Edmonton",
+    "nick": "Oilers",
+    "abbr": "EDM",
+    "color": "00205b",
+    "alt": "ff4c00",
+    "score": 4
+   },
+   "home": {
+    "place": "Boston",
+    "nick": "Bruins",
+    "abbr": "BOS",
+    "color": "231f20",
+    "alt": "fdb71a",
+    "score": 1
+   },
+   "line": 42,
    "total": 6.5
   },
   {
-   "id": "401910213",
+   "id": "401910219",
    "league": "nba",
    "day": "2026-12-29",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "LA",
-    "nick": "Clippers",
-    "abbr": "LAC",
-    "color": "12173f",
-    "alt": "c8102e",
-    "score": 118
+    "place": "Houston",
+    "nick": "Rockets",
+    "abbr": "HOU",
+    "color": "ce0e2d",
+    "alt": "000000",
+    "score": 113
    },
    "home": {
-    "place": "Indiana",
-    "nick": "Pacers",
-    "abbr": "IND",
-    "color": "0c2340",
-    "alt": "ffd520",
-    "score": 120
+    "place": "Los Angeles",
+    "nick": "Lakers",
+    "abbr": "LAL",
+    "color": "552583",
+    "alt": "fdb927",
+    "score": 131
    },
-   "line": -8.5,
-   "total": 220.5
+   "line": 1.5,
+   "total": 225.5
   },
   {
-   "id": "401873146",
-   "league": "nfl",
-   "day": "2026-12-27",
+   "id": "401922064",
+   "league": "wcbb",
+   "day": "2026-12-30",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Tampa Bay",
-    "nick": "Buccaneers",
-    "abbr": "TB",
-    "color": "bd1c36",
-    "alt": "3e3a35",
-    "score": 26
+    "place": "Minnesota",
+    "nick": "Golden Gophers",
+    "abbr": "MINN",
+    "color": "5e0a2f",
+    "alt": "fab41c",
+    "score": 81
    },
    "home": {
-    "place": "Atlanta",
-    "nick": "Falcons",
-    "abbr": "ATL",
-    "color": "a71930",
-    "alt": "000000",
-    "score": 9
+    "place": "Maryland",
+    "nick": "Terrapins",
+    "abbr": "MD",
+    "color": "ce1126",
+    "alt": "ffffff",
+    "score": 84
    },
-   "line": 3,
-   "total": 41.5
-  },
-  {
-   "id": "401874423",
-   "league": "cfb",
-   "day": "2026-12-28",
-   "neutral": true,
-   "note": "Freedom Mortgage Military Bowl",
-   "away": {
-    "place": "Army",
-    "nick": "Black Knights",
-    "abbr": "ARMY",
-    "color": "000000",
-    "alt": "d3bc8d",
-    "score": 34
-   },
-   "home": {
-    "place": "Virginia Tech",
-    "nick": "Hokies",
-    "abbr": "VT",
-    "color": "6a2c3e",
-    "alt": "cf4520",
-    "score": 18
-   },
-   "line": 3.5,
-   "total": 38.5
+   "line": -5.5,
+   "total": 146.5
   }
  ]
 }
