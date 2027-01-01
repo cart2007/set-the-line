@@ -1,130 +1,130 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "games": [
   {
-   "id": "401926066",
-   "league": "mcbb",
-   "day": "2026-12-30",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "New Haven",
-    "nick": "Chargers",
-    "abbr": "NHVN",
-    "color": "041e42",
-    "alt": "ffc425",
-    "score": 53
-   },
-   "home": {
-    "place": "Nebraska",
-    "nick": "Cornhuskers",
-    "abbr": "NEB",
-    "color": "e31937",
-    "alt": "ffffff",
-    "score": 93
-   },
-   "line": -37.5,
-   "total": 140.5
-  },
-  {
-   "id": "401873155",
-   "league": "nfl",
-   "day": "2026-12-28",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "New York",
-    "nick": "Giants",
-    "abbr": "NYG",
-    "color": "003c7f",
-    "alt": "c9243f",
-    "score": 10
-   },
-   "home": {
-    "place": "Detroit",
-    "nick": "Lions",
-    "abbr": "DET",
-    "color": "0076b6",
-    "alt": "bbbbbb",
-    "score": 17
-   },
-   "line": -7.5,
-   "total": 50.5
-  },
-  {
-   "id": "401893032",
+   "id": "401893019",
    "league": "nhl",
-   "day": "2026-12-30",
-   "neutral": false,
-   "note": "",
-   "away": {
-    "place": "Edmonton",
-    "nick": "Oilers",
-    "abbr": "EDM",
-    "color": "00205b",
-    "alt": "ff4c00",
-    "score": 4
-   },
-   "home": {
-    "place": "Boston",
-    "nick": "Bruins",
-    "abbr": "BOS",
-    "color": "231f20",
-    "alt": "fdb71a",
-    "score": 1
-   },
-   "line": 42,
-   "total": 6.5
-  },
-  {
-   "id": "401910219",
-   "league": "nba",
    "day": "2026-12-29",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Houston",
-    "nick": "Rockets",
-    "abbr": "HOU",
-    "color": "ce0e2d",
-    "alt": "000000",
-    "score": 113
+    "place": "Columbus",
+    "nick": "Blue Jackets",
+    "abbr": "CBJ",
+    "color": "002d62",
+    "alt": "e31937",
+    "score": 4
    },
    "home": {
-    "place": "Los Angeles",
-    "nick": "Lakers",
-    "abbr": "LAL",
-    "color": "552583",
-    "alt": "fdb927",
-    "score": 131
+    "place": "Montreal",
+    "nick": "Canadiens",
+    "abbr": "MTL",
+    "color": "c41230",
+    "alt": "013a81",
+    "score": 3
    },
-   "line": 1.5,
-   "total": 225.5
+   "line": -35,
+   "total": 5.5
   },
   {
-   "id": "401922064",
+   "id": "401922868",
    "league": "wcbb",
    "day": "2026-12-30",
    "neutral": false,
    "note": "",
    "away": {
-    "place": "Minnesota",
-    "nick": "Golden Gophers",
-    "abbr": "MINN",
-    "color": "5e0a2f",
-    "alt": "fab41c",
-    "score": 81
+    "place": "Kansas",
+    "nick": "Jayhawks",
+    "abbr": "KU",
+    "color": "0051ba",
+    "alt": "e8000d",
+    "score": 68
    },
    "home": {
-    "place": "Maryland",
-    "nick": "Terrapins",
-    "abbr": "MD",
-    "color": "ce1126",
-    "alt": "ffffff",
-    "score": 84
+    "place": "West Virginia",
+    "nick": "Mountaineers",
+    "abbr": "WVU",
+    "color": "eaaa00",
+    "alt": "002855",
+    "score": 77
    },
-   "line": -5.5,
-   "total": 146.5
+   "line": -13.5,
+   "total": 137.5
+  },
+  {
+   "id": "401873156",
+   "league": "nfl",
+   "day": "2026-12-31",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Baltimore",
+    "nick": "Ravens",
+    "abbr": "BAL",
+    "color": "29126f",
+    "alt": "000000",
+    "score": 30
+   },
+   "home": {
+    "place": "Cincinnati",
+    "nick": "Bengals",
+    "abbr": "CIN",
+    "color": "fb4f14",
+    "alt": "000000",
+    "score": 37
+   },
+   "line": -11.5,
+   "total": 52.5
+  },
+  {
+   "id": "401874299",
+   "league": "cfb",
+   "day": "2026-12-30",
+   "neutral": true,
+   "note": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
+   "away": {
+    "place": "Miami",
+    "nick": "Hurricanes",
+    "abbr": "MIA",
+    "color": "f47423",
+    "alt": "035131",
+    "score": 18
+   },
+   "home": {
+    "place": "Utah",
+    "nick": "Utes",
+    "abbr": "UTAH",
+    "color": "be0000",
+    "alt": "ffffff",
+    "score": 35
+   },
+   "line": 1.5,
+   "total": 61.5
+  },
+  {
+   "id": "401910228",
+   "league": "nba",
+   "day": "2026-12-31",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "LA",
+    "nick": "Clippers",
+    "abbr": "LAC",
+    "color": "12173f",
+    "alt": "c8102e",
+    "score": 123
+   },
+   "home": {
+    "place": "Cleveland",
+    "nick": "Cavaliers",
+    "abbr": "CLE",
+    "color": "860038",
+    "alt": "bc945c",
+    "score": 135
+   },
+   "line": -10.5,
+   "total": 230.5
   }
  ]
 }
