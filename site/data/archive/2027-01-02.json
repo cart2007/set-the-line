@@ -1,0 +1,130 @@
+{
+ "date": "2027-01-02",
+ "games": [
+  {
+   "id": "401910232",
+   "league": "nba",
+   "day": "2026-12-31",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Los Angeles",
+    "nick": "Lakers",
+    "abbr": "LAL",
+    "color": "552583",
+    "alt": "fdb927",
+    "score": 116
+   },
+   "home": {
+    "place": "New Orleans",
+    "nick": "Pelicans",
+    "abbr": "NO",
+    "color": "0a2240",
+    "alt": "b4975a",
+    "score": 111
+   },
+   "line": 11.5,
+   "total": 226.5
+  },
+  {
+   "id": "401912827",
+   "league": "wcbb",
+   "day": "2026-12-31",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Kentucky",
+    "nick": "Wildcats",
+    "abbr": "UK",
+    "color": "0033a0",
+    "alt": "ffffff",
+    "score": 79
+   },
+   "home": {
+    "place": "Florida",
+    "nick": "Gators",
+    "abbr": "FLA",
+    "color": "0021a5",
+    "alt": "fa4616",
+    "score": 59
+   },
+   "line": 20.5,
+   "total": 133.5
+  },
+  {
+   "id": "401920583",
+   "league": "mcbb",
+   "day": "2026-12-31",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "UConn",
+    "nick": "Huskies",
+    "abbr": "CONN",
+    "color": "0c2340",
+    "alt": "a2aaad",
+    "score": 72
+   },
+   "home": {
+    "place": "Butler",
+    "nick": "Bulldogs",
+    "abbr": "BTLR",
+    "color": "0d1361",
+    "alt": "00a3e0",
+    "score": 60
+   },
+   "line": 10.5,
+   "total": 143.5
+  },
+  {
+   "id": "401874320",
+   "league": "cfb",
+   "day": "2027-01-01",
+   "neutral": true,
+   "note": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+   "away": {
+    "place": "Iowa",
+    "nick": "Hawkeyes",
+    "abbr": "IOWA",
+    "color": "231f20",
+    "alt": "fcd116",
+    "score": 21
+   },
+   "home": {
+    "place": "Notre Dame",
+    "nick": "Fighting Irish",
+    "abbr": "ND",
+    "color": "062340",
+    "alt": "c99700",
+    "score": 34
+   },
+   "line": -10.5,
+   "total": 45.5
+  },
+  {
+   "id": "401893030",
+   "league": "nhl",
+   "day": "2026-12-30",
+   "neutral": false,
+   "note": "",
+   "away": {
+    "place": "Washington",
+    "nick": "Capitals",
+    "abbr": "WSH",
+    "color": "d71830",
+    "alt": "0b1f41",
+    "score": 4
+   },
+   "home": {
+    "place": "New York",
+    "nick": "Islanders",
+    "abbr": "NYI",
+    "color": "00529b",
+    "alt": "f47d31",
+    "score": 2
+   },
+   "line": 48,
+   "total": 5.5
+  }
+ ]
+}
